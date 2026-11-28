@@ -98,7 +98,7 @@ A web-based emergency management platform connecting patients, hospitals, and am
 
 **Tech Stack:** React, Node.js, Express.js, MongoDB
 
-[![GitHub](https://img.shields.io/badge/GITHUB-VIEW_CODE-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Niharika-Sondagar/Lifeline_Connect.git
+[![GitHub](https://img.shields.io/badge/GITHUB-VIEW_CODE-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Niharika-Sondagar/Lifeline_Connect.git)
 
 ---
 
@@ -145,41 +145,9 @@ A web-based application that allows patients to book doctor appointments, view a
 
 An interactive space exploration application that allows users to explore galaxies, celestial objects, and fascinating information about the universe.
 
-*Tech Stack:* YOUR_GALAXY_TECH_STACK
+*Tech Stack:* HTML,CSS
 
 [![GitHub](https://img.shields.io/badge/GITHUB-VIEW_CODE-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Niharika-Sondagar/Galaxy-Explorer.git)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Niharika-Sondagar&show_icons=true&theme=radical&hide_border=true" height="180" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niharika-Sondagar&layout=compact&theme=radical&hide_border=true" height="180" />
-
-</div>
-
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Niharika-Sondagar&theme=radical&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Niharika-Sondagar&theme=react-dark&hide_border=true" />
-
-</div>
 
 ---
 
