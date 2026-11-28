@@ -15,15 +15,14 @@
 - 🎓 Computer Engineering Student
 - 💻 Interested in Full Stack Development
 - 🚀 Building web applications and real-world projects
-- 🌱 Currently exploring backend development and system design
-- 🤝 Interested in hackathons, open-source projects, and problem-solving
+- 🤝 Interested in open-source projects, and problem-solving
 - 📫 How to reach me: **ngirishbhaisondagar026@gmail.com**
 
 ---
 
 ## 🏆 Competitive Programming Profiles
 
-[![LeetCode](https://img.shields.io/badge/LEETCODE-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white)](YOUR_LEETCODE_URL)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Niharikasondagar/)
 
 ---
 
