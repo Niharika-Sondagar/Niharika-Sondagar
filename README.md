@@ -116,7 +116,7 @@ A web-based vehicle rental platform connecting vehicle owners and customers. Use
 
 A stock portfolio application that helps users manage their investments, track stock holdings, and monitor portfolio performance.
 
-*Tech Stack:* YOUR_STOCK_TECH_STACK
+*Tech Stack:*  Flutter, Dart, REST API, SQLite
 
 [![GitHub](https://img.shields.io/badge/GITHUB-VIEW_CODE-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RiyaPujara/stock_analysis.git)
 
@@ -145,7 +145,7 @@ A web-based application that allows patients to book doctor appointments, view a
 
 An interactive space exploration application that allows users to explore galaxies, celestial objects, and fascinating information about the universe.
 
-*Tech Stack:* HTML,CSS
+*Tech Stack:* HTML5,CSS3
 
 [![GitHub](https://img.shields.io/badge/GITHUB-VIEW_CODE-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Niharika-Sondagar/Galaxy-Explorer.git)
 
